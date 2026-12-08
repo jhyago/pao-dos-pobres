@@ -6,9 +6,9 @@ rode o arquivo "usando" no navegador.
 
 ## Como rodar
 
-1. Abra o **XAMPP Control Panel** e clique em **Start** no Apache.
-2. No navegador, acesse `http://localhost/pao-dos-pobres/`.
-3. Entre na pasta da aula e clique no arquivo que você quer rodar.
+1. Abra o **XAMPP Control Panel** e clique em **Start** no Apache
+2. No navegador, acesse `http://localhost/pao-dos-pobres/`
+3. Entre na pasta da aula e clique no arquivo que você quer rodar
 
 ## Trilha de estudos
 
