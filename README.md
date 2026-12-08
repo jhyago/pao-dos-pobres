@@ -1,7 +1,7 @@
 # PHP Orientado a Objetos
 
-Siga os arquivos **na ordem dos números**. Cada classe (`01-Livro.php`) vem seguida
-do arquivo que a usa (`02-usando-o-Livro.php`). Leia a classe primeiro e depois
+Siga os arquivos **na ordem dos números**. Cada classe vem seguida
+do arquivo que a usa. Leia a classe primeiro e depois
 rode o arquivo "usando" no navegador.
 
 ## Como rodar
