@@ -120,12 +120,6 @@ Extensões que usamos neste curso:
 
 Depois de mexer no `php.ini`, **reinicie o Apache** no XAMPP (Stop e Start).
 
-Para conferir quais estão ligadas, rode no terminal:
-
-```
-C:\xampp\php\php.exe -m
-```
-
 ### 3. Xdebug (a única que NÃO vem no XAMPP)
 
 O Xdebug é a extensão que deixa o VS Code "pausar" o PHP e mostrar o código
